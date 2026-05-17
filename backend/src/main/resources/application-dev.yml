@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/personal_website?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false
+    username: root
+    password: 1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 300000
+      connection-timeout: 20000
+
+app:
+  upload:
+    base-path: D:/vibecoding_projects/personal-website - trae-cn + dsv4pro/backend/uploads
+    image-path: images
+    music-path: music
+  jwt:
+    secret: personal-website-jwt-secret-key-2026-dev-only
+    expiration: 86400

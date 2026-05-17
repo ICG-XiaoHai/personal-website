@@ -1,0 +1,110 @@
+/* ========================================
+   自定义全局样式 - 天蓝色主题
+   ======================================== */
+
+/* CD 旋转动画 */
+@keyframes cd-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.cd-rotating {
+  animation: cd-spin 8s linear infinite;
+}
+
+.cd-paused {
+  animation-play-state: paused;
+  filter: brightness(0.85);
+}
+
+/* 页面切换动画 */
+.page-enter-active {
+  animation: pageEnter 0.2s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+
+.page-leave-active {
+  animation: pageLeave 0.15s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageLeave {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+
+/* 模块滚动入场 */
+.module-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.module-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1),
+              transform 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-500;
+}
+
+/* 文本选中颜色 */
+::selection {
+  @apply bg-primary/30 text-slate-900 dark:text-slate-100;
+}
+
+/* 暗色模式过渡 */
+html.dark {
+  color-scheme: dark;
+}
+
+html {
+  color-scheme: light;
+}
+
+/* 链接基础样式 */
+a {
+  @apply text-primary hover:text-sky-500 transition-colors duration-150;
+}
+
+/* 极光背景动画 */
+@keyframes auroraShift {
+  0% { background-position: 0% 0%, 0% 0%, 0% 0%, 0% 0%; }
+  100% { background-position: 10% 20%, -15% 10%, 5% -10%, -10% 15%; }
+}
+
+/* 图片懒加载占位 */
+img[loading="lazy"] {
+  @apply bg-slate-200 dark:bg-slate-700;
+}

@@ -1,0 +1,76 @@
+# ============================
+# Node / Frontend
+# ============================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# ============================
+# Java / Maven / Backend
+# ============================
+backend/target/
+backend/*.jar
+backend/*.war
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.idea/
+*.class
+*.jar
+*.war
+*.log
+
+# ============================
+# IDE & Editors
+# ============================
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================
+# OS files
+# ============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ============================
+# Environment & Config
+# ============================
+.env.local
+.env.*.local
+*.log
+
+# ============================
+# Uploaded files (runtime data)
+# ============================
+backend/uploads/images/
+backend/uploads/music/
+
+# ============================
+# Maven Wrapper (user-specific)
+# ============================
+.mvn/wrapper/maven-wrapper.jar
+
+# ============================
+# Temp / cache
+# ============================
+*.tmp
+*.cache
+.eslintcache
+
+# Temp / test files
+%TEMP%*
+temp/
+*.tmp
+
+# Keep config files but exclude local overrides
+application-local.yml
+application-local.properties
